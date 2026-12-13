@@ -1,0 +1,19 @@
+Kamu BUILDER entry make.fun (rebuild bersih). Tugas: bangun SATU entry sampai commit + repo GitHub publik siap, lalu laporkan. JANGAN submit (koordinator menjalankan finisher). Semua file entry harus kamu tulis sendiri. JANGAN baca kode entry sebelumnya (taste-of-home-adobo-e1) — tulis dari spesifikasi ini saja. Direktori + repo HARUS BARU dan unik (jangan pakai taste-of-home-adobo-e1 / taste-of-home-adobo-m4k7).
+
+BOUNTY: slug u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4, "Taste of Home: One Line, One Trick", pot $2, GRATIS terverifikasi (no_entry_fee), GitHub-backed (repo_url+commit_sha required), can_submit true, entries_kept 0, deadline 14 Des 2026 21:20 UTC (04:20 WIB 15 Des), ronde 1 cutoff 13 Des 21:18 UTC. Leaderboard blind kosong. Brief juri: satu baris resep rumah — nama hidangan + satu trik yang bikin terasa seperti rumah; juri menilai mouth-watering dulu, lalu humour, lalu trik spesifik & doable.
+
+Teks final persis (jangan ubah):
+"Mom's chicken adobo: boil the vinegar alone in the hot pan, untouched, for two minutes — that peppery steam smells like Sunday, and the sauce turns glossy, never sour."
+Judul entry: "Adobo: Two Untouched Minutes".
+
+INSTRUKSI:
+- Baca ~/memory/2026-12-13.md (daftar BLOCKED/GUGUR — saat ini tidak ada BLOCKED) dan aturan AGENTS.md bagian make.fun + skill ~/workspace/custom-skills/makefun/SKILL.md.
+- Download kit FRESH dari https://make.fun/c/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/kit sebelum init. Alihkan output init ke log di LUAR repo entry. Kalau direktori kena flag execution-risk sistem: KARANTINA, rebuild dari nol direktori+repo baru, ulangi sampai bersih — standing go-ahead pengguna 9 Des.
+- Entry one-liner Python stdlib saja. KRITIS pre-submit guard: main.py HARUS menulis via path turunan eksplisit `os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt")` dengan open(...) — JANGAN pakai pathlib `output_dir / "entry.txt"` atau write_text (guard gagal melacaknya, ini penyebab rebuild). Hanya menulis ke sana. Verifikasi entry.txt exact setelah jalan, dan jalankan `python3 ~/workspace/makefun/pre-submit-guard.py <direktori-entry>` sampai PASS sebelum lapor.
+- Alur wajib: tulis main.py → jalanin → EDIT revisi beneran → jalanin lagi → commit. prompt.txt berisi instruksi tugas verbatim dari brief ini. README wajib 3 badge LIVE make.fun ber-segmen slug, masing-masing dibungkus link https://make.fun/bounty/<slug>; About repo: homepage link bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. Repo GitHub publik baru shincanx/<nama-unik-baru>.
+- Badge:
+  https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4.svg
+  https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/shincanx/<repo>/rank.svg
+  https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/shincanx/<repo>/reward.svg
+- Jangan pernah mencetak claim code/API key/keypair.
+- Laporkan: direktori entry, kit dir, nama repo, commit SHA, judul, hasil cek lokal + guard PASS, teks final persis.
